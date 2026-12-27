@@ -1,6 +1,6 @@
 {
   "name": "dsh-quota-hub",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Unified real-time quota dashboard for DeepSeek Harness: OpenCodeGo windows, DeepSeek balance, OpenRouter credits, SiliconFlow and Moonshot balances in one collapsible panel — auto-detects configured credentials, no keys leave the host.",
   "keywords": [
     "dsh",
@@ -66,13 +66,18 @@
         "0.1.3-alpha.1": "compatible",
         "0.1.3-alpha.2": "compatible",
         "0.2.0-rc.1": "compatible",
-        "0.2.0-rc.2": "compatible"
+        "0.2.0-rc.2": "compatible",
+        "0.2.1-rc.2": "compatible",
+        "0.3.0-rc.1": "compatible",
+        "0.3.0-rc.5": "compatible",
+        "0.4.0-rc.1": "compatible",
+        "0.1.7-rc.2": "compatible"
       }
     }
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
-    "@deepseek-ai/dsh-typert-protocol": "^0.1.0-rc.6 || ^0.2.0-rc.1"
+    "@deepseek-ai/dsh-typert-protocol": "^0.1.0-rc.6 || ^0.2.0-rc.1 || ^0.3.0-rc.1 || ^0.4.0-rc.1"
   },
   "dependencies": {
     "zod": "^4.4.3"
